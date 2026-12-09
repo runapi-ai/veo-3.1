@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.2.11](https://github.com/runapi-ai/veo-3.1/releases/tag/v0.2.11) - 2026-12-09
+
+### Fixed
+- Update Veo 3 references to Veo 3.1 in the skill description.
+
+
 ## [v0.2.10](https://github.com/runapi-ai/veo-3.1/releases/tag/v0.2.10) - 2026-08-12
 
 ### Changed
