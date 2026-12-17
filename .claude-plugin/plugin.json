@@ -3,8 +3,6 @@
   "version": "0.2.11",
   "description": "RunAPI Veo 3 skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/veo-3.1/SKILL.md"
-    }
+    "./skills/veo-3.1"
   ]
 }
